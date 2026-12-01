@@ -12,8 +12,6 @@ DayPop puts your calendar in the macOS menu bar, keeps upcoming meetings in view
 
 Requires macOS 15 Sequoia or later · Apple silicon & Intel · Free
 
-<sub>DayPop hasn't shipped its first release yet. The download link will work once 0.1.0 is published.</sub>
-
 <img src="assets/screenshots/agenda-light.png" width="380" alt="DayPop's Today agenda: back-to-back status, the meeting in progress with a Join button, and upcoming meetings">
 &nbsp;
 <img src="assets/screenshots/agenda-dark.png" width="380" alt="The same agenda in dark mode">
