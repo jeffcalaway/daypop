@@ -63,6 +63,16 @@ DayPop lives in the menu bar and has no Dock icon. The welcome guide opens on fi
 
 The **Google Calendar** view in the popover is Google's own website with its own sign-in, kept separate from your browser. If Google won't allow sign-in there for your account, DayPop shows **Open in Browser** and the Today agenda keeps working.
 
+### "Google hasn't verified this app"
+
+Before the permission screen, Google warns that **Google hasn't verified this app**. That's because DayPop hasn't gone through Google's app verification, not because anything is wrong with it. DayPop still gets only the read-only access listed under [Privacy](#privacy). To continue:
+
+1. Click **Advanced** in the bottom-left corner of the warning. Don't click **Back to safety**.
+2. Click **Go to DayPop (unsafe)**.
+3. On the next screen, tick both calendar boxes and click **Continue**.
+
+You may see this warning again when you connect another account or click **Reconnect**.
+
 ## The menu bar icon
 
 <img src="assets/screenshots/menubar-icons-light.png" width="330" alt="Menu bar icons: 3 meetings left, a highlighted 2 when a meeting is starting, the date 30 with a waiting-reminder dot, and 99+">
@@ -227,6 +237,7 @@ DayPop's notifications follow your Focus settings. Fullscreen and popup announce
 | Problem | Try this |
 | --- | --- |
 | No reminders | Check **Settings → Announcements**, make sure the calendar's **Announce** box is on, and check that announcements aren't paused. For notifications, allow DayPop in **System Settings → Notifications**. |
+| Google says "Google hasn't verified this app" | Click **Advanced**, then **Go to DayPop (unsafe)**. See [why](#google-hasnt-verified-this-app). |
 | An account says "Reconnect" | Google access expired or was revoked. Click **Reconnect**. |
 | Events look out of date | Click refresh (⌘R) in the popover. The footer shows when DayPop last synced, or that it's offline. |
 | Shortcut says "Unavailable" | Another app uses that combination. Record a different one. |
