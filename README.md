@@ -24,7 +24,7 @@ Requires macOS 15 Sequoia or later · Apple silicon & Intel · Free
 
 - **Your day at a glance.** The menu bar icon shows how many meetings you have left today, or today's date.
 - **Your calendar, one click away.** Google Calendar and a native Today agenda live in a popover.
-- **Reminders you won't miss.** A fullscreen announcement, a floating popup or a quiet notification, 5 minutes before by default.
+- **Reminders you won't miss.** A fullscreen announcement, a floating popup or a quiet notification, when each meeting starts by default.
 - **One-click Join** for Google Meet, Zoom, Microsoft Teams and Webex.
 - **Careful while you present.** DayPop keeps meeting details off your screen when it can tell you're presenting, and Presentation Mode makes sure of it.
 - **Private by design.** Read-only access, no DayPop server, no analytics.
@@ -91,7 +91,7 @@ The **Google Calendar** view in the popover is Google's own website with its own
 ## The calendar popover
 
 - **Calendar** shows Google Calendar itself (⌘1). **Today** is DayPop's native agenda (⌘2).
-- Today shows what's happening now, with a progress bar, then what's up next with Join buttons, and an availability summary such as "Back-to-back until 2:55 PM" or "Available for 45 min".
+- Today shows what's happening now, with a progress bar, then what's up next with Join buttons, and an availability summary such as "Back-to-back until 2:55 PM" or "Available for 45 min". To hide that summary, turn off **Show meeting status in Today's agenda** in **Settings → General**.
 - Click an event for details, a copy-link option, and a link to open it in Google Calendar.
 - Drag the corner to resize; each view remembers its size. Pin the popover to keep it open while you work.
 
@@ -119,9 +119,10 @@ DayPop also decides what counts as a meeting. Accepted events with other guests 
 | **Floating popup** | A gentler nudge in the top-right corner that never takes your keyboard focus. |
 | **Notification** | A standard macOS notification with Join and Snooze buttons. |
 
-- Timing: when it starts, or 1, 5 (default), 10, 15 or a custom number of minutes before. Turn on several times for extra reminders.
+- Timing: when it starts (default), or 1, 5, 10, 15 or a custom number of minutes before. Turn on several times for extra reminders.
 - **Join**, **Snooze** (1 minute, 5 minutes, or until it starts), **View** or **Dismiss** (Esc). Joining stops any remaining reminders for that event.
 - If several events are due together, they share one announcement.
+- Choose the sound in **Settings → Announcements**: any of your Mac's alert sounds, or your own sound added to the Sounds folder in your Library.
 - After sleep, DayPop shows at most one reminder per event, and none for events that have already ended.
 - Pause announcements for an hour or the rest of the day from the right-click menu.
 - Try each style with **Preview** in **Settings → Announcements**.
@@ -136,10 +137,10 @@ DayPop tries hard not to put meeting details on a screen you're sharing.
 - **Presentation Mode** can be turned on for 30 minutes, an hour, or until you turn it off. Use the right-click menu, Settings, or a keyboard shortcut.
 
 While DayPop thinks you're presenting:
-- there are no fullscreen or popup announcements
-- reminders become a generic notification ("An upcoming event needs your attention")
 - meeting titles disappear from the menu bar
-- DayPop never steals focus or opens links on its own
+- DayPop never opens links on its own
+
+During a detected call or mirroring, reminders still appear in your usual fullscreen or popup style, so you don't miss your next meeting. If you'd rather keep them off a shared screen, turn off **Show fullscreen and popup announcements during calls and mirroring** in Settings. Reminders then become a generic notification ("An upcoming event needs your attention"). In **Presentation Mode**, reminders are always a generic notification, and DayPop never steals focus.
 
 **Strict silent mode** goes further and shows nothing at all. It holds reminders (the icon shows a dot) and brings them back when you're done.
 

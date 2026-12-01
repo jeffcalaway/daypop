@@ -4,6 +4,18 @@ What's new in each DayPop release. Versions follow [Semantic Versioning](https:/
 
 ## Unreleased
 
+## 0.1.1 — 2026-12-01
+
+- **No more quitting during setup on macOS Sequoia.** DayPop 0.1.0 could quit right after you clicked Get Started on macOS 15. That's fixed.
+- **Google Calendar loads after sleep.** The calendar view now reloads reliably after your Mac sleeps or DayPop sits idle, and retries on its own when your Wi-Fi comes back.
+- **A little more delight.** Google-colored touches throughout: a playful color strip on reminders, a four-color loading spinner, a burst of color when a meeting starts or your day is done, and a sweep around your next meeting. All of it is quick, and it turns off with Reduce Motion.
+- **Reminders during meetings.** Fullscreen and popup reminders now still appear during calls and display mirroring, so you don't miss your next meeting. To keep them off a shared screen, turn off "Show fullscreen and popup announcements during calls and mirroring" in Settings and they become a generic notification, as before. Presentation Mode always keeps them private.
+- **Reminders arrive when meetings start.** New installs now remind you at the start time instead of 5 minutes before. If you've already set up DayPop, your timing stays as it is. You can add earlier reminders in Settings › Announcements.
+- **Pick your reminder sound.** Choose any of your Mac's alert sounds, or one of your own, in Settings › Announcements.
+- **Hide the meeting status card.** Turn off "Show meeting status in Today's agenda" in Settings › General to drop the "In a meeting" and availability card from the top of Today.
+- **"Presenting" means presenting.** The Presenting label now appears only when you're actually presenting, not in every meeting.
+- **Diagnostics you can share.** If DayPop ever quits unexpectedly, it offers to save a diagnostics report you can attach to an issue or email. You can also save one any time from Settings. It stays on your Mac and never includes calendar events, account emails or sign-in tokens.
+
 ## 0.1.0 — 2026-11-30
 
 The first release of DayPop: Google Calendar, right where you need it.
