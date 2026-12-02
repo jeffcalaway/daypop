@@ -4,6 +4,11 @@ What's new in each DayPop release. Versions follow [Semantic Versioning](https:/
 
 ## Unreleased
 
+## 0.1.2 — 2026-12-01
+
+- **Sign in to the Calendar view.** If you were already signed in to Google in your browser, the Calendar view could show Google's product page, and its Sign in button opened your browser instead. Now DayPop shows its sign-in note there, and Sign in opens Google's sign-in page right inside DayPop.
+- **Clearer Announce boxes.** Calendars you've hidden never announce, and their Announce box now shows that by being unchecked. Turn on Show to choose whether a calendar announces.
+
 ## 0.1.1 — 2026-12-01
 
 - **No more quitting during setup on macOS Sequoia.** DayPop 0.1.0 could quit right after you clicked Get Started on macOS 15. That's fixed.
