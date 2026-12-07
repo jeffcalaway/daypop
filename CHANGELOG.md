@@ -4,6 +4,10 @@ What's new in each DayPop release. Versions follow [Semantic Versioning](https:/
 
 ## Unreleased
 
+## 0.1.3 — 2026-12-07
+
+- **Fullscreen reminders on every screen.** With more than one monitor, fullscreen reminders now cover all of them, so you'll see one wherever you're looking. Press Esc to close them all at once. Popup reminders still appear on just one screen.
+
 ## 0.1.2 — 2026-12-01
 
 - **Sign in to the Calendar view.** If you were already signed in to Google in your browser, the Calendar view could show Google's product page, and its Sign in button opened your browser instead. Now DayPop shows its sign-in note there, and Sign in opens Google's sign-in page right inside DayPop.
