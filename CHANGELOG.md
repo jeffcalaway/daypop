@@ -4,6 +4,11 @@ What's new in each DayPop release. Versions follow [Semantic Versioning](https:/
 
 ## Unreleased
 
+## 0.1.4 — 2026-12-08
+
+- **Know right away when Google needs you to sign in again.** If an account's Google sign-in expires, DayPop now sends one notification and puts a small dot on its menu bar icon, so you don't have to open DayPop to find out.
+- **Reconnect in one click.** Click the notification, the Reconnect button at the bottom of Today, or "Reconnect…" at the top of the menu bar icon's right-click menu. Google's sign-in opens in your browser with your account already filled in.
+
 ## 0.1.3 — 2026-12-07
 
 - **Fullscreen reminders on every screen.** With more than one monitor, fullscreen reminders now cover all of them, so you'll see one wherever you're looking. Press Esc to close them all at once. Popup reminders still appear on just one screen.
